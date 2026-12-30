@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hridoy | Store Management Professional</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.7}
+nav{position:sticky;top:0;background:#0f172a;padding:12px;text-align:center;z-index:9}
+nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:600;display:inline-block}
+nav a:hover{color:#fbbf24}
+header{background:linear-gradient(135deg,#4f46e5,#db2777,#f59e0b);color:#fff;text-align:center;padding:80px 20px}
+.av{width:130px;height:130px;border-radius:50%;background:#fff;color:#4f46e5;font-size:58px;font-weight:800;line-height:130px;margin:0 auto 20px;border:6px solid rgba(255,255,255,.4)}
+h1{font-size:44px;line-height:1.2}
+.btn{display:inline-block;margin-top:22px;background:#fff;color:#4f46e5;padding:12px 30px;border-radius:30px;text-decoration:none;font-weight:700}
+section{max-width:950px;margin:auto;padding:45px 18px}
+h2{text-align:center;font-size:30px;color:#4f46e5;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;padding:24px;border-radius:16px;box-shadow:0 8px 22px rgba(0,0,0,.08);border-top:5px solid #db2777;transition:.25s}
+.card:hover{transform:translateY(-6px)}
+.ic{font-size:34px}
+.stats{text-align:center}
+.stats b{display:block;font-size:34px;color:#db2777}
+.job{background:#fff;border-left:6px solid #f59e0b;border-radius:10px;padding:20px;margin-bottom:16px;box-shadow:0 6px 18px rgba(0,0,0,.07)}
+.tags{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.tags span{background:linear-gradient(135deg,#4f46e5,#06b6d4);color:#fff;padding:9px 18px;border-radius:30px;font-weight:600}
+mark{background:#fef08a;padding:0 4px}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:35px 18px}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#exp">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#edu">Education</a><a href="#contact">Contact</a></nav>
+<header>
+<div class="av">H</div>
+<h1>Hridoy</h1>
+<p>Store Management Professional | Sweater &amp; Garments Industry</p>
+<a class="btn" href="#contact">Contact Me</a>
+</header>
+<section class="grid stats">
+<div class="card"><b>4+</b>Years in Store</div>
+<div class="card"><b>2</b>Store Types: General &amp; Spare Parts</div>
+<div class="card"><b>2</b>Sectors: Sweater &amp; Garments</div>
+</section>
+<section id="about"><h2>About Me</h2>
+<div class="card"><p>I am a store professional with about 4 years of experience in sweater and garments manufacturing. I handle day-to-day store operations, follow FIFO/LIFO methods and have faced various factory audits. My goal is to grow into an Assistant Manager (Store) role.</p></div></section>
+<section id="exp"><h2>Experience</h2>
+<div class="job"><h3>Senior Store Officer</h3><p><mark>[Company name]</mark> | <mark>[Start – End]</mark></p></div>
+<div class="job"><h3>Store Officer</h3><p><mark>[Company name]</mark> | <mark>[Start – End]</mark></p></div></section>
+<section id="work"><h2>What I Do</h2><div class="grid"><div class="card"><div class="ic">📦</div><h3>Receiving</h3><p>Checking incoming goods against challan and purchase order.</p></div><div class="card"><div class="ic">🗂️</div><h3>Storage</h3><p>Arranging, labelling and locating items for quick access.</p></div><div class="card"><div class="ic">📤</div><h3>Issuing</h3><p>Issuing materials against approved requisitions.</p></div><div class="card"><div class="ic">📊</div><h3>Stock Records</h3><p>Maintaining bin cards, ledgers and stock reports.</p></div><div class="card"><div class="ic">⚙️</div><h3>Spare Parts</h3><p>Managing machine spare parts to support production.</p></div><div class="card"><div class="ic">✅</div><h3>Audit Readiness</h3><p>Keeping documents and store areas ready for factory audits.</p></div></div></section>
+<section id="skills"><h2>Skills</h2><div class="tags"><span>Inventory Control</span><span>General Store</span><span>Spare Parts Store</span><span>FIFO</span><span>LIFO</span><span>Factory Audits</span><span>Sweater Production</span><span>Garments (Shirt) Production</span></div></section>
+<section id="edu"><h2>Education &amp; Training</h2><div class="grid">
+<div class="card"><h3>Education</h3><p><mark>[Degree, Institute, Year]</mark></p></div>
+<div class="card"><h3>Training</h3><p><mark>[Training name, Year]</mark></p></div>
+<div class="card"><h3>Languages</h3><p>Bengali, English</p></div></div></section>
+<footer id="contact"><h3>Contact</h3><p>Email: <mark style="color:#000">[your email]</mark></p><p>&copy; 2027 Hridoy</p></footer>
+</body>
+</html>
